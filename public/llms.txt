@@ -1,0 +1,13 @@
+# $CLIENT_NAME
+
+> $CLIENT_DESCRIPTION
+
+## Pages
+
+- [Accueil]($CLIENT_URL/): à compléter au fil du build.
+
+## Contact
+
+$CLIENT_NAME
+$CLIENT_ADDRESS
+$CLIENT_EMAIL
