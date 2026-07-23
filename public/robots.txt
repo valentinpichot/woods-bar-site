@@ -38,4 +38,4 @@ Allow: /
 User-agent: Bytespider
 Allow: /
 
-Sitemap: https://woods-bar-site.vercel.app/sitemap.xml
+Sitemap: https://site-omega-ten-97.vercel.app/sitemap.xml
