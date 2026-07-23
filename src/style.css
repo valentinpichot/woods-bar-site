@@ -121,6 +121,19 @@ body {
     inset 0 1px 0 rgba(255, 255, 255, 0.08);
 }
 
+/* Variante quasi-opaque du glass — panneaux de contenu pleins (menu mobile
+   déplié) où la lisibilité du texte prime sur l'effet verre, contrairement
+   au pill de nav fermé qui reste plus transparent pour l'esthétique. */
+.neo-glass-solid {
+  background: color-mix(in srgb, var(--color-secondary) 96%, transparent);
+  backdrop-filter: blur(24px) saturate(140%);
+  -webkit-backdrop-filter: blur(24px) saturate(140%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow:
+    0 10px 40px -12px rgba(0, 0, 0, 0.7),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
 .neo-glass-pressable {
   transition:
     box-shadow 0.2s ease,

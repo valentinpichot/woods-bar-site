@@ -110,7 +110,7 @@ onMounted(() => {
       </div>
     </nav>
 
-    <div v-if="open" class="neo-glass mt-2 rounded-[2rem] px-6 py-5 lg:hidden">
+    <div v-if="open" class="neo-glass-solid mt-2 rounded-[2rem] px-6 py-5 lg:hidden">
       <ul class="flex flex-col gap-1">
         <li v-for="(link, i) in links" :key="i">
           <a
