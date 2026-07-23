@@ -25,9 +25,11 @@ onMounted(() => {
   gsap.set(logoEl.value, { opacity: 0, scale: 0.85 })
   gsap.to(logoEl.value, { opacity: 1, scale: 1, duration: 0.6, ease: "power3.out" })
 
+  // Overlay toujours pleinement opaque (jamais de fondu) : seule la position
+  // (y) anime, pour ne jamais laisser transparaître le contenu en dessous
+  // pendant la sortie.
   gsap.to(overlayEl.value, {
     y: "-100%",
-    opacity: 0,
     duration: 0.8,
     delay: DISPLAY_MS / 1000,
     ease: "power3.inOut",

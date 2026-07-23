@@ -73,8 +73,8 @@ onMounted(() => {
 <template>
   <header class="fixed inset-x-0 top-0 z-40 w-full px-4 pt-4 sm:px-6 sm:pt-5">
     <nav class="neo-glass flex h-16 items-center justify-between rounded-[2rem] px-4 sm:px-6">
-      <a href="#accueil" aria-label="Woods Bar — accueil" @click.prevent="go('#accueil')">
-        <Logo class="text-base sm:text-lg" />
+      <a href="#accueil" aria-label="Woods Bar — accueil" class="relative z-10 shrink-0" @click.prevent="go('#accueil')">
+        <Logo class="text-base sm:text-lg" :img-size="88" />
       </a>
 
       <ul ref="listEl" class="relative hidden items-center gap-0.5 lg:flex">

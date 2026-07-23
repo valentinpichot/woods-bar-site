@@ -112,7 +112,7 @@ body {
 /* Glassmorphism — utilisé par les variantes qui en ont besoin (Nav Glass
    Pill, Contact Orbit, panneaux flottants) — pas la totalité du site. */
 .neo-glass {
-  background: color-mix(in srgb, var(--color-secondary) 60%, transparent);
+  background: color-mix(in srgb, var(--color-secondary) 80%, transparent);
   backdrop-filter: blur(20px) saturate(160%);
   -webkit-backdrop-filter: blur(20px) saturate(160%);
   border: 1px solid rgba(255, 255, 255, 0.1);

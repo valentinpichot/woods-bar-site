@@ -3,7 +3,7 @@
 // vraie photo terrain disponible (terrasse avec clients, brief.md) en
 // plein cadre portrait, logo/mascotte en reveal via le Preloader, texte en
 // overlay. Ancre l'identité "24H Hunaudières" dès la première seconde.
-import { ArrowUpRight, MapPin } from "lucide-vue-next"
+import { ArrowUpRight, MapPin, Clock } from "lucide-vue-next"
 import { Button } from "@/components/ui/button"
 import { scrollToHash } from "@/composables/useLenis"
 </script>
@@ -26,9 +26,11 @@ import { scrollToHash } from "@/composables/useLenis"
         Bienvenue chez Woods Bar, votre QG bières &amp; ambiance
       </h1>
       <p class="mt-4 max-w-md text-sm text-white/80">
-        Posez vos valises : bières, vins, cocktails &amp; mocktails, snacking et une ambiance chaleureuse, sur la terrasse ou à l'intérieur,
-        du lundi au samedi.
+        Posez vos valises : bières, vins, cocktails &amp; mocktails, snacking et une ambiance chaleureuse, sur la terrasse ou à l'intérieur.
       </p>
+      <div class="neo-glass mt-4 inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-semibold text-white">
+        <Clock class="size-4 text-[var(--color-accent)]" /> Lundi – Samedi · 15h – 23h
+      </div>
       <div class="mt-7 flex flex-wrap items-center gap-3">
         <Button size="lg" @click="scrollToHash('#contact')"> Nous contacter <ArrowUpRight class="size-4" data-icon="inline-end" /> </Button>
         <Button size="lg" variant="ghost" @click="scrollToHash('#infos')">Horaires &amp; adresse</Button>
