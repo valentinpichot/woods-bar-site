@@ -41,10 +41,12 @@ body {
   transform: translateY(24px);
 }
 
-/* Neumorphisme — variante sombre, utilisé sur les cartes secondaires. */
+/* Neumorphisme — variante sombre, utilisé sur les cartes secondaires.
+   Ombre teintée brun chaud (jamais un noir pur froid) pour rester dans
+   l'ambiance "bar en soirée" du design system. */
 :root {
   --neo-light: rgba(255, 255, 255, 0.06);
-  --neo-dark: rgba(0, 0, 0, 0.55);
+  --neo-dark: rgba(15, 8, 4, 0.6);
 }
 
 @layer components {
@@ -77,33 +79,33 @@ body {
 
 .neo-btn-primary {
   box-shadow:
-    6px 6px 14px rgba(109, 91, 255, 0.28),
+    6px 6px 14px rgba(217, 122, 43, 0.32),
     -6px -6px 14px rgba(255, 255, 255, 0.06);
 }
 .neo-btn-primary:hover {
   box-shadow:
-    8px 8px 18px rgba(109, 91, 255, 0.36),
+    8px 8px 18px rgba(217, 122, 43, 0.4),
     -8px -8px 18px rgba(255, 255, 255, 0.08);
   transform: translateY(-2px);
 }
 .neo-btn-primary:active {
-  box-shadow: inset 3px 3px 8px rgba(40, 30, 110, 0.5);
+  box-shadow: inset 3px 3px 8px rgba(90, 45, 15, 0.5);
   transform: translateY(0);
 }
 
 .neo-btn-accent {
   box-shadow:
-    6px 6px 14px rgba(255, 176, 32, 0.28),
+    6px 6px 14px rgba(217, 122, 43, 0.32),
     -6px -6px 14px rgba(255, 255, 255, 0.06);
 }
 .neo-btn-accent:hover {
   box-shadow:
-    8px 8px 18px rgba(255, 176, 32, 0.36),
+    8px 8px 18px rgba(217, 122, 43, 0.4),
     -8px -8px 18px rgba(255, 255, 255, 0.08);
   transform: translateY(-2px);
 }
 .neo-btn-accent:active {
-  box-shadow: inset 3px 3px 8px rgba(110, 70, 10, 0.5);
+  box-shadow: inset 3px 3px 8px rgba(90, 45, 15, 0.5);
   transform: translateY(0);
 }
 
@@ -147,10 +149,10 @@ body {
   background:
     radial-gradient(
       120% 70% at 80% 0%,
-      color-mix(in srgb, var(--color-primary) 10%, var(--color-secondary)) 0%,
+      color-mix(in srgb, var(--color-primary) 16%, var(--color-secondary)) 0%,
       var(--color-secondary) 55%
     ),
-    radial-gradient(90% 60% at 0% 100%, color-mix(in srgb, var(--color-accent) 8%, var(--color-secondary)) 0%, var(--color-secondary) 60%),
+    radial-gradient(90% 60% at 0% 100%, color-mix(in srgb, var(--color-accent) 14%, var(--color-secondary)) 0%, var(--color-secondary) 60%),
     var(--color-secondary);
 }
 
@@ -266,8 +268,9 @@ body {
   background: linear-gradient(
     180deg,
     transparent 0%,
-    color-mix(in srgb, var(--color-secondary) 30%, transparent) 45%,
-    var(--color-secondary) 96%
+    color-mix(in srgb, var(--color-secondary) 25%, transparent) 40%,
+    color-mix(in srgb, var(--color-secondary) 92%, var(--color-primary) 8%) 75%,
+    var(--color-secondary) 97%
   );
 }
 

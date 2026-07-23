@@ -34,7 +34,12 @@ const activeIndex = ref(0)
 async function moveIndicator() {
   await nextTick()
   if (!listEl.value || !indicatorEl.value) return
-  const activeLi = listEl.value.children[activeIndex.value] as HTMLElement | undefined
+  // Ne pas utiliser `.children[activeIndex]` directement : le <div> indicateur
+  // est lui-même le premier enfant du <ul>, ce qui décale tous les index de 1
+  // (index 0 récupérait l'indicateur au lieu du premier <li>). On ne cible que
+  // les <li> réels.
+  const items = listEl.value.querySelectorAll(":scope > li")
+  const activeLi = items[activeIndex.value] as HTMLElement | undefined
   if (!activeLi) return
   const x = activeLi.offsetLeft
   const width = activeLi.offsetWidth

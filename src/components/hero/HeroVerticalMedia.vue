@@ -9,7 +9,7 @@ import { scrollToHash } from "@/composables/useLenis"
 </script>
 
 <template>
-  <section id="accueil" class="relative flex min-h-[100svh] w-full items-end overflow-hidden">
+  <section id="accueil" class="grain-overlay relative flex min-h-[100svh] w-full items-end overflow-hidden">
     <img
       src="/images/terrasse-clients.jpg"
       alt="Clients attablés sur la terrasse extérieure de Woods Bar, sous l'auvent rouge"
@@ -23,11 +23,11 @@ import { scrollToHash } from "@/composables/useLenis"
         <MapPin class="size-3.5" /> Sur la ligne droite des 24H — Ruaudin
       </span>
       <h1 class="mt-4 max-w-xl font-[var(--font-heading)] text-4xl font-bold leading-[1.05] text-white sm:text-5xl">
-        Woods Bar, votre QG bières &amp; ambiance à Ruaudin
+        Bienvenue chez Woods Bar, votre QG bières &amp; ambiance
       </h1>
       <p class="mt-4 max-w-md text-sm text-white/80">
-        Bières, vins, cocktails &amp; mocktails, snacking, diffusion sportive et événements — sur la terrasse ou à l'intérieur, du lundi au
-        samedi.
+        Posez vos valises : bières, vins, cocktails &amp; mocktails, snacking et une ambiance chaleureuse, sur la terrasse ou à l'intérieur,
+        du lundi au samedi.
       </p>
       <div class="mt-7 flex flex-wrap items-center gap-3">
         <Button size="lg" @click="scrollToHash('#contact')"> Nous contacter <ArrowUpRight class="size-4" data-icon="inline-end" /> </Button>
