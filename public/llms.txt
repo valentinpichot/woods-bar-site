@@ -1,13 +1,24 @@
-# $CLIENT_NAME
+# Woods Bar
 
-> $CLIENT_DESCRIPTION
+> Bar à bières à Ruaudin (Sarthe), sur la ligne droite des Hunaudières — à deux pas du circuit des 24 Heures du Mans. Bières, vins, cocktails et mocktails, snacking, diffusion sportive (foot, basket, rugby) et événements (concerts, fléchettes). Ouvert du lundi au samedi, 15h-23h.
 
 ## Pages
 
-- [Accueil]($CLIENT_URL/): à compléter au fil du build.
+- [Accueil](https://site-omega-ten-97.vercel.app/): présentation, services, avis clients, horaires, adresse et contact — site vitrine mono-page.
+
+## Services
+
+- Bières, vins & cocktails (mocktails sans alcool disponibles)
+- Snacking (planches, petite restauration)
+- Diffusion sportive (foot, basket, rugby)
+- Événements & concerts, soirées fléchettes
+- Terrasse extérieure
 
 ## Contact
 
-$CLIENT_NAME
-$CLIENT_ADDRESS
-$CLIENT_EMAIL
+Woods Bar
+ZAC des Hunaudières, 388 Route du Petit Bel Oeuvre, 72230 Ruaudin, France
+Téléphone : +33 2 43 18 94 33
+Email : woods.bar@outlook.fr
+Facebook : https://www.facebook.com/profile.php?id=61584704973590
+Instagram : https://instagram.com/woods_barlm

@@ -74,11 +74,15 @@ function onLeave(el: Element, done: () => void) {
   gsap.to(el, { opacity: 0, y: -16, duration: 0.32, ease: "power2.in", onComplete: done })
 }
 
+// Fallback générique si une page ne déclare pas de meta.description (§7
+// workflow-de-creation.md) — le site n'ayant qu'une route, router/index.ts
+// est en pratique la seule source utilisée pour la home.
 const DESCRIPTION =
-  "Woods Bar, bar à bières à Ruaudin (Sarthe) sur la ligne droite des Hunaudières : bières, vins, cocktails, snacking, diffusion sportive et événements. Ouvert du lundi au samedi, 15h-23h."
+  "Bar à bières à Ruaudin (Sarthe), sur la ligne droite des Hunaudières : bières, cocktails, snacking, diffusion sportive et événements. Ouvert lun-sam, 15h-23h."
 
 const title = computed(() => (route.meta.title as string) ?? SITE_NAME)
 const description = computed(() => (route.meta.description as string) ?? DESCRIPTION)
+
 const robots = computed(() => (route.meta.robots as string) ?? "index, follow")
 const canonical = computed(() => `${SITE_URL}${route.path}`)
 const ogImage = `${SITE_URL}/og-image.jpg`
@@ -87,11 +91,14 @@ const businessLd = {
   "@context": "https://schema.org",
   "@type": "BarOrPub",
   name: SITE_NAME,
-  description: DESCRIPTION,
+  description: description.value,
   url: SITE_URL,
+  image: `${SITE_URL}/og-image.jpg`,
+  logo: `${SITE_URL}/icon-512.png`,
   telephone: "+33243189433",
   email: "woods.bar@outlook.fr",
   priceRange: "$",
+  inLanguage: "fr-FR",
   address: {
     "@type": "PostalAddress",
     streetAddress: "388 Route du Petit Bel Oeuvre, ZAC des Hunaudières",
@@ -122,7 +129,7 @@ useHead({
     { property: "og:url", content: canonical },
     { property: "og:image", content: ogImage },
     { property: "og:image:width", content: "1200" },
-    { property: "og:image:height", content: "629" },
+    { property: "og:image:height", content: "630" },
     { property: "og:image:alt", content: SITE_NAME },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "twitter:title", content: title },
